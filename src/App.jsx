@@ -7,6 +7,7 @@ const projects = [
   { id: 'linux-agent', index: '05 / autonomous tooling', label: 'Linux agent', name: 'Linux Agent', description: 'A modular Linux agent that reasons, uses specialized tools, manipulates files, and recovers from errors in a ReAct loop.', tags: ['LangChain', 'LangGraph', 'Google Gemini'], skills: ['agents', 'llms'], demo: 'https://lnkd.in/p/g7hW-KDe', code: 'https://github.com/selva54321-bit/linux-agent', art: 'linux-art', amber: true },
 ];
 
+
 const skills = [
   ['agents', '✦', 'Agent orchestration'], ['llms', '◎', 'LLM APIs'], ['rag', '⌁', 'RAG pipelines'], ['fastapi', '{ }', 'FastAPI'], ['vector', '▦', 'Vector search'],
 ];
